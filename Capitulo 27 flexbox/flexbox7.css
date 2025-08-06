@@ -1,0 +1,36 @@
+@charset "UTF-8";
+body {
+    background-color: rgb(209, 152, 38);
+    font-size: 1.1em;
+}
+section.conteiner {
+    background-color: burlywood;
+    height: 100px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+}
+div#div {
+    background-color: bisque;
+    padding: 10px;
+    height: 20px;
+    flex-shrink: 1;
+    flex-grow: 1;
+    border: 2px solid;
+    margin: 2px;
+
+}
+section.flexa {
+    background-color: rgba(245, 245, 220, 0.582);
+    height: 150px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+}
+div#fle {
+    border: 2px solid;
+    padding: 10px;
+    /*flex-basis: 40px;*/
+    flex: 0 1 35px;
+    height: 20px;
+}

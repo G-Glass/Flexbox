@@ -1,0 +1,82 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgb(7, 226, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva,;
+}
+div.stretch {
+    background-color: goldenrod;
+    height: 100px;
+    display: flex;
+    /*border: 2px solid;*/
+    flex-flow: row wrap;
+    align-content: stretch;
+}
+div#st {
+    padding: 10px;
+    border: 2px solid;
+    width: 40px;
+    border-radius: 5px;
+}
+div.fstart {
+    background-color: goldenrod;
+    display: flex;
+    height: 100px;
+    flex-direction: row;
+    flex-flow: row wrap;
+    align-content: flex-start;
+}
+div#fs {
+    border: 2px solid;
+    padding: 10px;
+    width: 40px;
+}
+div.fend {
+    background-color: goldenrod;
+    display: flex;
+    height: 100px;
+    flex-flow: row wrap;
+
+    align-content: flex-end;
+}
+div#fen {
+    border: 2px solid;
+    padding: 10px;
+    width: 40px;
+}
+div.sbet {
+     background-color: goldenrod;
+    display: flex;
+    height: 100px;
+    flex-flow: row wrap;
+    align-content: space-between;
+}
+div#sb {
+    border: 2px solid;
+    width: 40px;
+    padding: 10px;
+}
+div.sev {
+     background-color: goldenrod;
+    display: flex;
+    height: 100px;
+    flex-flow: row wrap;
+    align-content: space-evenly;
+}
+div#se {
+    border: 2px solid;
+    padding: 10px;
+    width: 40px;
+}
+div.sar {
+     background-color: goldenrod;
+    display: flex;
+    height: 100px;
+    flex-flow: row wrap;
+    align-content: space-around;
+}
+div#sa {
+    padding: 10px;
+    border: 2px solid;
+    width: 40px;
+}

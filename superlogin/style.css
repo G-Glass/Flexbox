@@ -1,0 +1,137 @@
+@charset "UTF-8";
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(27, 99, 95);
+}
+main {
+    width: 100vw;
+    height: 100vh;
+    padding: 10px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+section {
+    border-radius: 5px;
+    background-color: black;
+    width: 80%;
+    height: 70%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+h2, div, form, p {
+    margin: 5px 0px;
+}
+article.conteiner1 {
+    background-color: black;
+    color: white;
+    width: 50%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+article.conteiner2 {
+    background-color: white;
+    width: 50%;
+    border-radius: 15px 0px 0px 15px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+p {
+    margin: 10px;
+    text-align: justify;
+}
+/*article {
+    margin: 5px;
+}*/
+h2 {
+    text-align: center;
+    margin: 10px;
+}
+.sub {
+    text-align: center;
+    margin: 10px 0px;
+    font-weight: bold;
+}
+.material-icons {
+    color: white;
+}
+.div1 {
+    display: flex;
+    align-items: center;
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+.div1 input {
+    width: auto;
+    margin: 0;
+    padding: 0 8px;
+}
+/*.div1 .material-icons {
+    color: white;
+    margin-left: 8px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}*/
+div {
+    width: 100%;
+    border-radius: 5px;
+    flex: 1 1 auto;
+    padding: 0px 0px;
+    font-weight: bold;
+    margin: auto;
+    color: black;
+}
+input {
+    border: 2px dotted blue;
+    text-align: center;
+    border-radius: 5px;
+    border: none;
+    height: 24px;
+}
+a {
+    color: white;
+}
+@media screen and (max-width: 600px) {
+    section {
+        background-color: rgb(27, 99, 95);
+        display: flex;
+        flex-flow: column-reverse nowrap;
+        justify-content: center;
+        align-items: center;
+        height: 9;
+        height: 100%;
+        width: 100%;
+    }
+    article.conteiner2 {
+        border-radius: 0px;
+        height: 30%;
+        width: 90%;
+        flex: 1 1 auto  ;
+    }
+    article.conteiner1 {
+        height: 60%;
+        width: 90%;
+        flex: 1 1 auto;
+    }
+}
+@media screen and (min-width: 1200px) {
+    section {
+        height: 50%;
+    }
+   
+    
+}

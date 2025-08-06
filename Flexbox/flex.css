@@ -1,0 +1,82 @@
+@charset "UTF-8";
+* {
+    margin: 0px;
+    padding: 0px;
+    font-size: 1em;
+}
+body {
+    background-color: rgba(209, 171, 93, 0.829);
+    width: 100vw;
+    height: 100vh;
+}
+main {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: flex-start;
+}
+section.sc1 {
+    background-color: rgb(17, 15, 8);
+    border: 2px solid rgb(20, 19, 16);
+    color: #0a0606;
+    flex-basis: 50%;
+    align-self: stretch;
+   /* display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-start;*/
+}
+section.sc1 img {
+    width: 120px;
+    
+}
+div.sc {
+    border: 2px solid white;
+    padding: 5px;
+    flex-basis: 5%;
+    border-radius: 5px;
+    background-color: rgb(243, 236, 236);
+    margin: 5px;
+}
+section.sc2 {
+    background-color: brown;
+    border: 2px solid brown;
+    color: white;
+    flex-basis: 20%;
+    align-self: center;
+}
+div#iten {
+    border: 2px solid;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+section.sc3 {
+    background-color: rgb(225, 233, 233);
+    border: 2px solid rgb(221, 227, 231);
+    color: rgb(31, 28, 15);
+    flex-basis: 20%;
+    align-self: center;
+}
+div#it {
+    border: 2px solid;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 7px;
+    background-color: gold;
+}
+section.sc4 {
+    background-color: rgba(224, 228, 6, 0.849);
+    border: 2px solid rgb(192, 192, 22);
+    color: black;
+    width: 30%;
+    align-self: stretch;
+}
+div#iti {
+    border: 2px solid;
+    padding: 10px;
+    margin: 5px;
+    flex-basis: 80%;
+    border-radius: 8px;
+    background-color: gold;
+}

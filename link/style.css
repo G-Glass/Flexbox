@@ -1,0 +1,138 @@
+@charset "UTF-8";
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Gill Sans',;
+}
+html, body {
+    width: 100vw;
+    height: 100svh;
+    font-size: 17px;
+    background-color: rgb(241, 247, 247);
+}
+header {
+    background-color: rgba(29, 238, 245, 0.829);
+}
+header h1{
+    text-align: center;
+    background-color: rgba(0, 141, 141, 0.911);
+}
+header menu {
+    margin: 10px;
+}
+menu ul li {
+    list-style: none;
+    font-weight: bold;
+}
+main {
+    background-color: rgba(26, 177, 204, 0.699);
+    margin: 10px 0px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+}
+section h2 {
+    background-color: rgb(42, 119, 119);
+    color: white ;
+    font-weight: bold;
+    text-align: center;
+    margin: 5px 0px
+}
+div.tabela {
+    overflow-x: auto;
+}
+table {
+    border-collapse: collapse;
+    margin: 10px 0px;
+    border: 1.5px solid black;
+}
+caption {
+    font-weight: bold;
+    background-color: darkslategrey;
+    color: white;
+}
+tr, th,td {
+    margin: 10px;
+    border-collapse: collapse;
+    border: 2px solid;
+    padding: 5px;
+}
+/*td :nth-child(2) {
+    background-color: rgb(0, 255, 149);
+}*/
+.sect2 {
+    background-color: rgba(139, 0, 0, 0.603);
+    color: white;
+    margin-top: 10px;
+}
+.sect2 h2 {
+    background-color: rgb(109, 24, 24);
+}
+.cgrup {
+    background-color: chocolate;
+}
+.dgrup {
+    background-color: bisque;
+}
+.fgrup {
+    background-color: rgba(180, 13, 13, 0.397);
+}
+.ggrup {
+    background-color: rgba(255, 127, 80, 0.623);
+}
+.hgrup {
+    background-color: darkgoldenrod;
+}
+.sect2 {
+    width: 100%;
+   
+}
+div.formulario {
+    width: 90%;
+    text-align: center;
+}
+.form {
+    color: black;
+    text-align: center;
+}
+fieldset {
+    border-radius: 10px;
+    background-color: bisque;
+    width: 100%;
+    margin: 3%;
+
+}
+fieldset h3 {
+    text-align: center;
+    margin: 5px 0px;
+}
+legend {
+    text-align: center;
+}
+div {
+    margin: 5px;
+}
+.sub {
+    background-color: rgba(216, 12, 12, 0.384);
+    margin-top: 50px;
+    display: block;
+    margin: auto;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+}
+.sex {
+    width: 70%;
+    text-align: center;
+    margin-left: 17%;
+    background-color: rgba(95, 139, 130, 0.432);
+}
+footer {
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+footer a {
+    color: white;
+}

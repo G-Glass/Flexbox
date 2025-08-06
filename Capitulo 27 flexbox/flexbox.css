@@ -1,0 +1,41 @@
+@charset "UTF-8";
+body {
+    background-color: #ecb767;
+}
+div.conteiner {
+    background-color: aqua;
+    display: flex;
+}
+div#itens {
+    background-color: rgba(165, 42, 42, 0.699);
+    border: 1px solid blue;
+    flex: auto;
+    text-align: center;
+}
+div.conter {
+    display: flex;
+    background-color: #f39303;
+   /* flex-direction: column;
+    flex-wrap: wrap;*/
+    flex-flow: row wrap;
+}
+div#entre {
+    border: 1px solid rgb(20, 2, 2);
+    text-align: center;
+    padding: 10px;
+    flex: auto;
+}
+div.conteiner2 {
+    background-color: black;
+    color: white;
+    margin-top: 10px;
+    display: flex;
+    flex-flow: row nowrap;
+}
+div#dentro {
+    border: 2px solid;
+    width: 20px;
+    text-align: center;
+    padding: 5px;
+
+}
